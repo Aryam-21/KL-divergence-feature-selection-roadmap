@@ -1,0 +1,11 @@
+strategy,bins,precision@34,rank lognormal_shift0.2,rank student_t3_shift0.3,rank shift_with_outliers,rank gamma_vs_exp
+quantile,5,1.0,23,25,13,8
+quantile,10,1.0,23,25,14,3
+quantile,20,1.0,23,26,14,4
+quantile,50,1.0,25,27,14,4
+quantile,100,1.0,25,27,15,4
+equal_width,5,1.0,27,29,13,14
+equal_width,10,1.0,25,26,14,9
+equal_width,20,1.0,26,27,14,8
+equal_width,50,1.0,26,27,15,4
+equal_width,100,1.0,26,27,15,5

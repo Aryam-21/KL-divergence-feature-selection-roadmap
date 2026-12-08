@@ -1,0 +1,7 @@
+,true signal in top-34,mean rank of true signal,worst true-signal rank,best noise rank
+KL (quantile),34,17.5,34.0,35.0
+KL (equal-width),34,17.5,34.0,35.0
+MI,26,25.529411764705884,116.0,22.0
+ANOVA F,25,38.44117647058823,146.0,26.0
+KS,34,17.5,34.0,35.0
+Wasserstein,31,19.823529411764707,38.0,1.0
